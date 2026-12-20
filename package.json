@@ -9,15 +9,13 @@
     "build": "vite build",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
-    "deploy": "bun run --sequential build wrangler:deploy",
     "dev": "vite dev",
     "format": "biome check --write",
     "knip": "knip && knip --production",
     "lint": "biome check",
     "prepare": "svelte-kit sync",
     "preview": "vite preview",
-    "test": "bun test",
-    "wrangler:deploy": "wrangler deploy"
+    "test": "bun test"
   },
   "overrides": {
     "@oxc-project/types": "0.156.0",
@@ -35,7 +33,6 @@
     "svelte-check": "4.8.1",
     "tailwindcss": "4.3.3",
     "typescript": "7.0.2",
-    "vite": "8.3.5",
-    "wrangler": "4.156.0"
+    "vite": "8.3.5"
   }
 }
